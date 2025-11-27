@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/" compress="false">
+	<file>anydesk_6.3.2-1_amd64.deb</file>
+	<file>wine-stable_2.0.2~zesty_amd64.deb</file>
+    </qresource>
+</RCC>
